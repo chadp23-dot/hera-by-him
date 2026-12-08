@@ -606,5 +606,25 @@ footer{background:#22040d;border-top:3px solid var(--gold);padding:28px 20px 116
   toggleBackBtn();
 })();
 </script>
+
+<style>/* audit-dec8-tabs: signature side tabs */
+.audit-tab{position:fixed;top:50%;transform:translateY(-50%);z-index:90;display:flex;flex-direction:column;align-items:center;gap:8px;background:#141414;color:#fff;text-decoration:none;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:14px 7px;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.audit-tab .vt{writing-mode:vertical-rl;line-height:1;white-space:nowrap}
+.audit-tab .arr{font-size:14px;line-height:1}
+.audit-tab-l{left:0;border-radius:0 10px 10px 0}
+.audit-tab-r{right:0;border-radius:10px 0 0 10px}
+</style>
+<a class="audit-tab audit-tab-l" href="#book" aria-label="Book Now, jump to the action section"><span class="vt">Book Now</span><span class="arr" aria-hidden="true">&#8595;</span></a>
+<a class="audit-tab audit-tab-r" href="#top" aria-label="Back to top"><span class="arr" aria-hidden="true">&#8593;</span><span class="vt">Back To Top</span></a>
+
+<style>/* audit-dec8-clearance: keep words clear of the fixed side tabs */
+@media (max-width:900px){
+  section{padding-left:54px!important;padding-right:54px!important;box-sizing:border-box!important}
+  .hero{padding-left:54px!important;padding-right:54px!important;box-sizing:border-box!important}
+  .wrap{width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+}
+</style>
+<style>/* audit-dec8-fix2 */@media (max-width:900px){#backToTop,#toTop,.back-to-top,.backtotop{display:none!important}}</style>
+<style>/* audit-dec8-desk */#backToTop,#toTop,.back-to-top,.backtotop{display:none!important}</style>
 </body>
 </html>
